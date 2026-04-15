@@ -1,0 +1,6 @@
+# Local MCP config with real tokens — never commit this
+mcp-configs/claude-desktop-config.json
+
+# OS files
+.DS_Store
+Thumbs.db

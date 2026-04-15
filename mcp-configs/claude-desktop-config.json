@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "rolldice": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-rolldice"]
+    },
+    "bootcamp-ai-agent": {
+      "command": "npx",
+      "args": ["-y", "@ausbizconsulting/bootcamp-ai-agent-mcp"]
+    },
+    "calendar-booking": {
+      "command": "npx",
+      "args": ["-y", "@ausbizconsulting/calendar-booking-mcp"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      }
+    }
+  }
+}
